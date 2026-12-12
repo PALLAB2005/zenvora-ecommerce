@@ -31,7 +31,7 @@ The project aims to provide customers with an intuitive shopping experience whil
 
 ## Features & Project Roadmap
 
-### Customer Storefront
+### Customer Storefront:
 
 - Modern and responsive homepage
 - Product listings and product details
