@@ -60,7 +60,7 @@ The project aims to provide customers with an intuitive shopping experience whil
 
 *Note: These are planned platform capabilities; implementation status depends on the current development stage.*
 
-## Technology Stack
+## Technology Stack:
 
 | Technology | Purpose |
 |---|---|
