@@ -115,7 +115,7 @@ git clone https://github.com/PALLAB2005/zenvora-ecommerce.git
 cd zenvora-ecommerce
 ```
 
-### 3. Install Dependencies
+### 3. Install Dependencies:
 
 ```bash
 npm install
