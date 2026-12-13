@@ -50,7 +50,7 @@ The project aims to provide customers with an intuitive shopping experience whil
 - Sales and revenue insights
 - Store configuration
 
-### Dropshipping Management
+### Dropshipping Management:
 
 - Supplier and product management
 - Inventory synchronization
