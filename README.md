@@ -41,7 +41,7 @@ The project aims to provide customers with an intuitive shopping experience whil
 - Checkout and order management
 - Order tracking
 
-### Admin Dashboard
+### Admin Dashboard:
 
 - Dashboard overview and analytics
 - Product and inventory management
