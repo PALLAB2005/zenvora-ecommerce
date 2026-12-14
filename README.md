@@ -75,7 +75,7 @@ The project aims to provide customers with an intuitive shopping experience whil
 | Zod | Validation |
 | Express.js | Backend framework dependency |
 
-## Project Structure
+## Project Structure:
 
 ```text
 zenvora-ecommerce/
