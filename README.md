@@ -101,7 +101,7 @@ zenvora-ecommerce/
 
 *The structure above illustrates the intended organization; adapt it to the actual source folders.*
 
-## Getting Started
+## Getting Started:
 
 ### 1. Clone the Repository
 
