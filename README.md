@@ -29,7 +29,7 @@
 
 The project aims to provide customers with an intuitive shopping experience while offering business owners tools to manage products, orders, customers, and store operations.
 
-## Features & Project Roadmap
+## Features & Project Roadmap:
 
 ### Customer Storefront:
 
